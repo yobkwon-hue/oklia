@@ -1,0 +1,475 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06DF253A200D9238665882F3 /* TagManagerSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CB0A96CA68049F64904C443 /* TagManagerSheet.swift */; };
+		29394C5A313EF6A30438AD20 /* StoreManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35E5E44FD4A4FCFBBECDA52A /* StoreManager.swift */; };
+		2DB6272EC622DE0A2A2D9296 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCDDF5F174E4E7AEC259AC75 /* DashboardView.swift */; };
+		31BE11A612E38FF6F61B61DC /* AlarmEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6027613EE0F2EFE4C71E5C /* AlarmEditorSheet.swift */; };
+		3303831E06F24AB849039A4E /* oklia_braun_pulse.wav in Resources */ = {isa = PBXBuildFile; fileRef = 4CD5F3E9140558E86ADC6826 /* oklia_braun_pulse.wav */; };
+		3FE89146D3ACA7D3BFAFF115 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C02BA3BE31A04BF0FEAA5CA /* Assets.xcassets */; };
+		46EC2E20447695DB3564BD72 /* OkliaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4FEE2C1F518A84F67E266C7 /* OkliaApp.swift */; };
+		53CC5944AF28C5DBF92FDE40 /* WakeRecheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D9E5BD9BBE6D33C089884AF /* WakeRecheckView.swift */; };
+		5BC455218C209F66A157E967 /* OkliaStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E81123E6C7A35A3FE9BE7B3 /* OkliaStore.swift */; };
+		6B842FE8703D5050ABA5CD1C /* AlarmModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 632186857FFC3B8017ECF4CC /* AlarmModels.swift */; };
+		76690603C1B480AD778B7998 /* BarcodeScannerRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = C79CE08A670D77EB49B64391 /* BarcodeScannerRepresentable.swift */; };
+		797D83E876962B525C1389F1 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 56870CE7E021107A4EBE4B12 /* Localizable.xcstrings */; };
+		83059BFA66580FCCC52B3D15 /* RootContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B084362B7568D269829BAAC1 /* RootContentView.swift */; };
+		8CDAA97B4BD3BC508524ED1A /* WakeMissionFullScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06A171A3144784CBC716FBA3 /* WakeMissionFullScreenView.swift */; };
+		B3554DB9A88DA17800DCDF3A /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = CAF16E348DB7F42C25603431 /* InfoPlist.xcstrings */; };
+		B8687F53B35C139D77AC99B6 /* AlarmAudioEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7DCBE25F13926B8A067B62E /* AlarmAudioEngine.swift */; };
+		C6B533E982FA130D4101618D /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = ECD11CC713FBC69C4F30EAC0 /* PrivacyInfo.xcprivacy */; };
+		CB82FF13DFDF718EE29B1E48 /* oklia_recheck_ping.wav in Resources */ = {isa = PBXBuildFile; fileRef = 42AB4A04343CF5C8A15BD131 /* oklia_recheck_ping.wav */; };
+		D1B75E47930412B03AEECB6C /* NFCTagScannerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65FFC3B7384F7998FAE7730A /* NFCTagScannerService.swift */; };
+		D2BDD5337F002A134A6AFD3D /* LifetimePaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 207CD19151053795C27F5102 /* LifetimePaywallView.swift */; };
+		D2C0AFD01AF44E5A364DA3BA /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 136D03C38DB0328B3AB142EC /* OnboardingView.swift */; };
+		DCE82A6BB6E927E51582CCFC /* AlarmSchedulerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6A65F782F9B88BAFE16795 /* AlarmSchedulerService.swift */; };
+		FC3B21463FDD2FC4B4D20B97 /* OkliaTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96DDEAE7F5677AB7999DB2C8 /* OkliaTheme.swift */; };
+		FFE6648151835E29EC5DF579 /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = 220BBD7FCD6E5D9CC2FA6457 /* L10n.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06A171A3144784CBC716FBA3 /* WakeMissionFullScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeMissionFullScreenView.swift; sourceTree = "<group>"; };
+		136D03C38DB0328B3AB142EC /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		1537D1ADB0F2B7BD75E7025E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1E81123E6C7A35A3FE9BE7B3 /* OkliaStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OkliaStore.swift; sourceTree = "<group>"; };
+		207CD19151053795C27F5102 /* LifetimePaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LifetimePaywallView.swift; sourceTree = "<group>"; };
+		21405CD39C22C868DDFAD140 /* Oklia.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Oklia.entitlements; sourceTree = "<group>"; };
+		220BBD7FCD6E5D9CC2FA6457 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = L10n.swift; sourceTree = "<group>"; };
+		35E5E44FD4A4FCFBBECDA52A /* StoreManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreManager.swift; sourceTree = "<group>"; };
+		3D9E5BD9BBE6D33C089884AF /* WakeRecheckView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WakeRecheckView.swift; sourceTree = "<group>"; };
+		42AB4A04343CF5C8A15BD131 /* oklia_recheck_ping.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = oklia_recheck_ping.wav; sourceTree = "<group>"; };
+		4CD5F3E9140558E86ADC6826 /* oklia_braun_pulse.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = oklia_braun_pulse.wav; sourceTree = "<group>"; };
+		56870CE7E021107A4EBE4B12 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		632186857FFC3B8017ECF4CC /* AlarmModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmModels.swift; sourceTree = "<group>"; };
+		65FFC3B7384F7998FAE7730A /* NFCTagScannerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCTagScannerService.swift; sourceTree = "<group>"; };
+		6CB0A96CA68049F64904C443 /* TagManagerSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagManagerSheet.swift; sourceTree = "<group>"; };
+		7C6A65F782F9B88BAFE16795 /* AlarmSchedulerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmSchedulerService.swift; sourceTree = "<group>"; };
+		96DDEAE7F5677AB7999DB2C8 /* OkliaTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OkliaTheme.swift; sourceTree = "<group>"; };
+		9C02BA3BE31A04BF0FEAA5CA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A7194691E97CAED8CDB2598E /* OkliaProducts.storekit */ = {isa = PBXFileReference; path = OkliaProducts.storekit; sourceTree = "<group>"; };
+		B084362B7568D269829BAAC1 /* RootContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootContentView.swift; sourceTree = "<group>"; };
+		C4FEE2C1F518A84F67E266C7 /* OkliaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OkliaApp.swift; sourceTree = "<group>"; };
+		C79CE08A670D77EB49B64391 /* BarcodeScannerRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarcodeScannerRepresentable.swift; sourceTree = "<group>"; };
+		C7DCBE25F13926B8A067B62E /* AlarmAudioEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmAudioEngine.swift; sourceTree = "<group>"; };
+		CAF16E348DB7F42C25603431 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		CCDDF5F174E4E7AEC259AC75 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		ECD11CC713FBC69C4F30EAC0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		EE6027613EE0F2EFE4C71E5C /* AlarmEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlarmEditorSheet.swift; sourceTree = "<group>"; };
+		FBB8725FCEDD77C02FBA3C55 /* Oklia.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Oklia.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		06A3C6878CFAAF6ECE480791 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				CAF16E348DB7F42C25603431 /* InfoPlist.xcstrings */,
+				56870CE7E021107A4EBE4B12 /* Localizable.xcstrings */,
+				5D1BB6C56BB0AD25675CD3D0 /* Sounds */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5A7428D6E214D8821EFB0A31 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				96DDEAE7F5677AB7999DB2C8 /* OkliaTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		5D1BB6C56BB0AD25675CD3D0 /* Sounds */ = {
+			isa = PBXGroup;
+			children = (
+				4CD5F3E9140558E86ADC6826 /* oklia_braun_pulse.wav */,
+				42AB4A04343CF5C8A15BD131 /* oklia_recheck_ping.wav */,
+			);
+			path = Sounds;
+			sourceTree = "<group>";
+		};
+		605834DBDD322BB5BAE81C8E /* Oklia */ = {
+			isa = PBXGroup;
+			children = (
+				9C02BA3BE31A04BF0FEAA5CA /* Assets.xcassets */,
+				1537D1ADB0F2B7BD75E7025E /* Info.plist */,
+				21405CD39C22C868DDFAD140 /* Oklia.entitlements */,
+				C4FEE2C1F518A84F67E266C7 /* OkliaApp.swift */,
+				ECD11CC713FBC69C4F30EAC0 /* PrivacyInfo.xcprivacy */,
+				B035BF6E5988FADF0B5C6851 /* Configuration */,
+				9324F6F759DEDBD5590DD3EF /* Localization */,
+				EFACDB03B8D4DB81C718C9E8 /* Models */,
+				06A3C6878CFAAF6ECE480791 /* Resources */,
+				F67BFCFEF0112E6FE4FF104C /* Services */,
+				5A7428D6E214D8821EFB0A31 /* Theme */,
+				6A66A4A55FE79D341FF18360 /* Views */,
+			);
+			path = Oklia;
+			sourceTree = "<group>";
+		};
+		6A66A4A55FE79D341FF18360 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE6027613EE0F2EFE4C71E5C /* AlarmEditorSheet.swift */,
+				C79CE08A670D77EB49B64391 /* BarcodeScannerRepresentable.swift */,
+				CCDDF5F174E4E7AEC259AC75 /* DashboardView.swift */,
+				207CD19151053795C27F5102 /* LifetimePaywallView.swift */,
+				136D03C38DB0328B3AB142EC /* OnboardingView.swift */,
+				B084362B7568D269829BAAC1 /* RootContentView.swift */,
+				6CB0A96CA68049F64904C443 /* TagManagerSheet.swift */,
+				06A171A3144784CBC716FBA3 /* WakeMissionFullScreenView.swift */,
+				3D9E5BD9BBE6D33C089884AF /* WakeRecheckView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		9324F6F759DEDBD5590DD3EF /* Localization */ = {
+			isa = PBXGroup;
+			children = (
+				220BBD7FCD6E5D9CC2FA6457 /* L10n.swift */,
+			);
+			path = Localization;
+			sourceTree = "<group>";
+		};
+		B035BF6E5988FADF0B5C6851 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				A7194691E97CAED8CDB2598E /* OkliaProducts.storekit */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		D3C138A52CD4939AEEC39665 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FBB8725FCEDD77C02FBA3C55 /* Oklia.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EFACDB03B8D4DB81C718C9E8 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				632186857FFC3B8017ECF4CC /* AlarmModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		F31D1268458E3D88252308C0 = {
+			isa = PBXGroup;
+			children = (
+				605834DBDD322BB5BAE81C8E /* Oklia */,
+				D3C138A52CD4939AEEC39665 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F67BFCFEF0112E6FE4FF104C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				C7DCBE25F13926B8A067B62E /* AlarmAudioEngine.swift */,
+				7C6A65F782F9B88BAFE16795 /* AlarmSchedulerService.swift */,
+				65FFC3B7384F7998FAE7730A /* NFCTagScannerService.swift */,
+				1E81123E6C7A35A3FE9BE7B3 /* OkliaStore.swift */,
+				35E5E44FD4A4FCFBBECDA52A /* StoreManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9EF38843A5443CBADA106569 /* Oklia */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 977EA946FD62F4CE4A9F0425 /* Build configuration list for PBXNativeTarget "Oklia" */;
+			buildPhases = (
+				ABF33AE1FEF3F10FDFA6EF53 /* Sources */,
+				FC0FB4E08F0A69D619A3181C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Oklia;
+			packageProductDependencies = (
+			);
+			productName = Oklia;
+			productReference = FBB8725FCEDD77C02FBA3C55 /* Oklia.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C47E47F86FE0A94AFEEDC6BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					9EF38843A5443CBADA106569 = {
+						DevelopmentTeam = 2Z7CLX56YD;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C30F658A1267AC9B3D85D896 /* Build configuration list for PBXProject "Oklia" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				ja,
+				ko,
+			);
+			mainGroup = F31D1268458E3D88252308C0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D3C138A52CD4939AEEC39665 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9EF38843A5443CBADA106569 /* Oklia */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FC0FB4E08F0A69D619A3181C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3FE89146D3ACA7D3BFAFF115 /* Assets.xcassets in Resources */,
+				B3554DB9A88DA17800DCDF3A /* InfoPlist.xcstrings in Resources */,
+				797D83E876962B525C1389F1 /* Localizable.xcstrings in Resources */,
+				C6B533E982FA130D4101618D /* PrivacyInfo.xcprivacy in Resources */,
+				3303831E06F24AB849039A4E /* oklia_braun_pulse.wav in Resources */,
+				CB82FF13DFDF718EE29B1E48 /* oklia_recheck_ping.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		ABF33AE1FEF3F10FDFA6EF53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8687F53B35C139D77AC99B6 /* AlarmAudioEngine.swift in Sources */,
+				31BE11A612E38FF6F61B61DC /* AlarmEditorSheet.swift in Sources */,
+				6B842FE8703D5050ABA5CD1C /* AlarmModels.swift in Sources */,
+				DCE82A6BB6E927E51582CCFC /* AlarmSchedulerService.swift in Sources */,
+				76690603C1B480AD778B7998 /* BarcodeScannerRepresentable.swift in Sources */,
+				2DB6272EC622DE0A2A2D9296 /* DashboardView.swift in Sources */,
+				FFE6648151835E29EC5DF579 /* L10n.swift in Sources */,
+				D2BDD5337F002A134A6AFD3D /* LifetimePaywallView.swift in Sources */,
+				D1B75E47930412B03AEECB6C /* NFCTagScannerService.swift in Sources */,
+				46EC2E20447695DB3564BD72 /* OkliaApp.swift in Sources */,
+				5BC455218C209F66A157E967 /* OkliaStore.swift in Sources */,
+				FC3B21463FDD2FC4B4D20B97 /* OkliaTheme.swift in Sources */,
+				D2C0AFD01AF44E5A364DA3BA /* OnboardingView.swift in Sources */,
+				83059BFA66580FCCC52B3D15 /* RootContentView.swift in Sources */,
+				29394C5A313EF6A30438AD20 /* StoreManager.swift in Sources */,
+				06DF253A200D9238665882F3 /* TagManagerSheet.swift in Sources */,
+				8CDAA97B4BD3BC508524ED1A /* WakeMissionFullScreenView.swift in Sources */,
+				53CC5944AF28C5DBF92FDE40 /* WakeRecheckView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3F92A85A3D7CC3CFA0D86A40 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Oklia/Oklia.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z7CLX56YD;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Oklia/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yobkwonhue.oklia;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		91181D60DC65D5197C8FDCD8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E3AB3B7E520EBCEB3500E874 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Oklia/Oklia.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2Z7CLX56YD;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Oklia/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yobkwonhue.oklia;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F2B72DDCB9A00ACFEAD76145 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		977EA946FD62F4CE4A9F0425 /* Build configuration list for PBXNativeTarget "Oklia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3F92A85A3D7CC3CFA0D86A40 /* Debug */,
+				E3AB3B7E520EBCEB3500E874 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C30F658A1267AC9B3D85D896 /* Build configuration list for PBXProject "Oklia" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F2B72DDCB9A00ACFEAD76145 /* Debug */,
+				91181D60DC65D5197C8FDCD8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C47E47F86FE0A94AFEEDC6BD /* Project object */;
+}

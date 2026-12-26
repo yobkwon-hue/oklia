@@ -1,0 +1,98 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia"
+          }
+        }
+      }
+    },
+    "NSAlarmKitUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia schedules native wake-up alarms that reliably ring through Silent Mode and Focus at your chosen time."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia는 무음 및 집중 모드에서도 지정한 기상 시각에 정확히 울리는 시스템 기상 알람을 예약하기 위해 알람 권한을 사용합니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okliaは消音モードや集中モード中でも設定時刻に確実に鳴動するシステム目覚ましを予約するためにアラーム権限を使用します。"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia uses the camera strictly on-device to scan your registered household barcode and dismiss an active wake-up alarm."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia는 기기 내부에서만 등록된 생활 바코드를 스캔해 기상 알람을 해제하기 위해 카메라 권한을 사용합니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okliaは登録済みのバーコードを端末内のみで読み取り、起床アラームを解除するためにカメラを使用します。"
+          }
+        }
+      }
+    },
+    "NFCReaderUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia scans your registered household NFC tag on-device to verify wake-up and dismiss an active alarm."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oklia는 기기 내부에서만 등록된 NFC 태그를 스캔해 기상을 확인하고 알람을 해제합니다."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Okliaは登録済みのNFCタグを端末内のみで読み取り、起床を確認してアラームを解除します。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

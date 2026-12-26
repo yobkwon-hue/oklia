@@ -1,0 +1,44 @@
+{
+  "identifier": "E74A2B10",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "9.99",
+      "familyShareable": true,
+      "internalID": "6740010001",
+      "localizations": [
+        {
+          "description": "Unlock multiple barcode & NFC tag presets, T+5m wake recheck, and volume fade-in forever.",
+          "displayName": "Oklia Lifetime Unlock",
+          "locale": "en_US"
+        },
+        {
+          "description": "다중 바코드·NFC 태그 프리셋, T+5분 기상 재확인, 볼륨 페이드인을 평생 잠금 해제합니다.",
+          "displayName": "Oklia 평생 소장",
+          "locale": "ko"
+        },
+        {
+          "description": "複数のバーコード・NFCタグ登録、解除5分後の二度寝確認、音量フェードインを永久に解放します。",
+          "displayName": "Oklia 買い切りPRO",
+          "locale": "ja"
+        }
+      ],
+      "productID": "com.yobkwonhue.oklia.lifetime",
+      "referenceName": "Oklia Lifetime Unlock",
+      "type": "NonConsumable"
+    }
+  ],
+  "settings": {
+    "_applicationInternalID": "6740010000",
+    "_developerTeamID": "2Z7CLX56YD",
+    "_failTransactionsEnabled": false,
+    "_locale": "en_US",
+    "_storefront": "USA",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

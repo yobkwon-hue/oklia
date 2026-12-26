@@ -1,0 +1,29 @@
+# Xcode & Build Artifacts
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.dSYM.zip
+*.dSYM
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# App Store Connect Secrets & Temp Scripts
+*.p8
+*AuthKey*
+.env
+.env.*
+AppStore_Submit/asc_runtime/
+scripts/__pycache__/
+
+# macOS
+.DS_Store

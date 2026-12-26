@@ -1,0 +1,39 @@
+name: Oklia
+options:
+  bundleIdPrefix: com.yobkwonhue
+  deploymentTarget:
+    iOS: "17.0"
+  developmentLanguage: en
+  knownRegions:
+    - en
+    - ko
+    - ja
+  fileTypes:
+    storekit:
+      buildPhase: none
+targets:
+  Oklia:
+    type: application
+    platform: iOS
+    sources:
+      - path: Oklia
+        excludes:
+          - "VectorIcons/**"
+    info:
+      path: Oklia/Info.plist
+    entitlements:
+      path: Oklia/Oklia.entitlements
+    settings:
+      base:
+        DEVELOPMENT_TEAM: 2Z7CLX56YD
+        CODE_SIGN_STYLE: Automatic
+        PRODUCT_BUNDLE_IDENTIFIER: com.yobkwonhue.oklia
+        MARKETING_VERSION: 1.0.0
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        GENERATE_INFOPLIST_FILE: NO
+    scheme:
+      storeKitConfiguration: Oklia/Configuration/OkliaProducts.storekit
